@@ -1,5 +1,8 @@
 package dungeon
 
 func Split(gold, players int) (int, int) {
-	return 0, 0 // TODO
+	if players == 0 || gold == 0 {
+		return 0, 0
+	}
+	return gold / players, gold % players
 }
